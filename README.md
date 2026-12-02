@@ -17,10 +17,10 @@ An original top-down arena arcade game set in a rain-slicked art-deco city at ni
 ## Run it locally
 
 ```sh
-node serve.ts
+node serve.ts --port 8080
 ```
 
-Then open `http://localhost:8080/` in a desktop browser.
+Then open `http://localhost:8080/` in a desktop browser (`?shot=cover|boss|gameover|title&seed=1` stages the reproducible screenshot scenes).
 
 ---
 
